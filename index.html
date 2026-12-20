@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9">
+  <meta name="description" content="Atharva Garde — Business Intelligence, Data Engineering & Applied AI. I build data systems that make complex operations easier to understand.">
+  <meta property="og:title" content="Atharva Garde — Data, systems & a little curiosity">
+  <meta property="og:description" content="Interactive portfolio featuring Amazon business intelligence, AWS cloud architectures, and applied AI projects.">
+  <title>Atharva Garde — Data, systems & a little curiosity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress-track" aria-hidden="true"><div id="readProgress"></div></div>
+  <header class="nav-wrap">
+    <nav class="nav layout" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Atharva Garde home"><span class="brand-icon">a<span>✳</span></span><span>atharva<span class="brand-dot">.</span></span></a>
+      <div class="nav-links"><a href="#story">story</a><a href="#work">work</a><a href="#lab">playground</a><a href="#contact">say hello ↗</a></div>
+      <div class="nav-actions"><button id="themeBtn" class="circle-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">☾</button><button id="menuBtn" class="mobile-menu circle-btn" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero layout" id="home">
+      <div class="hero-eyebrow"><span class="status"><span class="status-led"></span> BUILDING THINGS THAT MATTER</span><span class="hero-location">BASED IN THE USA <span class="dotsep">✳</span> OPEN TO OPPORTUNITIES</span></div>
+      <div class="hero-content">
+        <div class="hero-left">
+          <p class="tiny-label">HI, I'M ATHARVA <span class="wave" aria-label="waving hand">✳</span></p>
+          <h1>I make <span class="scribble">data</span><br>make <em>sense.</em></h1>
+          <p class="hero-description">Part builder, part problem-solver. I turn messy data, cloud infrastructure, and emerging AI into <strong>things people can actually use.</strong></p>
+          <div class="hero-cta"><a class="btn btn-dark" href="#work">Explore my work <span>↗</span></a><a class="btn btn-outline" href="#lab">Try the playground <span>↗</span></a></div>
+          <div class="hero-proof"><div class="proof-stacked"><span>SQL</span><span>AWS</span><span>AI</span></div><p>Previously building BI systems<br>at <b>Amazon Last Mile</b></p></div>
+        </div>
+        <div class="hero-right">
+          <div class="orbital" id="orbital" aria-label="Interactive areas of expertise">
+            <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+            <div class="orbit-trace"></div>
+            <div class="center-blob"><div class="blob-emoji">✳</div><span>THINK → BUILD<br>→ IMPROVE</span></div>
+            <button class="planet planet-data selected" data-orbit="data" type="button" aria-label="Explore data engineering"><span class="planet-emoji">◈</span><span>DATA</span></button>
+            <button class="planet planet-cloud" data-orbit="cloud" type="button" aria-label="Explore cloud systems"><span class="planet-emoji">☁</span><span>CLOUD</span></button>
+            <button class="planet planet-ai" data-orbit="ai" type="button" aria-label="Explore applied AI"><span class="planet-emoji">✺</span><span>AI</span></button>
+            <button class="planet planet-impact" data-orbit="impact" type="button" aria-label="Explore business impact"><span class="planet-emoji">↗</span><span>IMPACT</span></button>
+            <div class="orbit-note" id="orbitNote" aria-live="polite"><b>01 / DATA SYSTEMS</b><span>From scattered sources to decisions you can trust.</span></div>
+            <div class="tiny-star star-one">✦</div><div class="tiny-star star-two">✳</div><div class="tiny-star star-three">+</div>
+          </div>
+        </div>
+      </div>
+      <a href="#story" class="scroll-hint"><span class="scroll-arrow">↓</span> SCROLL TO GET TO KNOW ME</a>
+      <div class="hero-bottom-decoration" aria-hidden="true">✳</div>
+    </section>
+    <div class="ticker" aria-label="Specialties"><div class="ticker-inner" aria-hidden="true">CURIOUS BY DEFAULT <span>✳</span> SQL + PYTHON <span>✳</span> AWS CLOUD <span>✳</span> APPLIED AI <span>✳</span> BUILD WITH PURPOSE <span>✳</span> CURIOUS BY DEFAULT <span>✳</span> SQL + PYTHON <span>✳</span> AWS CLOUD <span>✳</span> APPLIED AI <span>✳</span> BUILD WITH PURPOSE <span>✳</span></div></div>
+    <section class="section story-section layout" id="story">
+      <div class="section-heading"><span class="section-index">01 / THE HUMAN BEHIND THE SQL</span><span class="section-mark">✳</span></div>
+      <div class="story-grid"><div><h2>Not just<br><span class="underline-swoop">another</span><br>data person.</h2><div class="story-sticker" aria-hidden="true">STAY<br>CURIOUS<br>↗</div></div><div class="story-copy"><p>I started with computer science and a simple question: <em>How can technology make difficult problems feel smaller?</em></p><p>That curiosity took me from hands-on data engineering to a master's in Business Analytics & AI, and then to Amazon—where I worked on the infrastructure and reporting behind last-mile operations.</p><p>I care about the part most dashboards don't show: <strong>how the information got there, whether you can trust it, and what it changes.</strong></p><div class="story-facts"><div><span>01</span><b>ENGINEER'S MIND</b><small>Systems, not just charts</small></div><div><span>02</span><b>BUSINESS LENS</b><small>Outcomes over outputs</small></div><div><span>03</span><b>ALWAYS LEARNING</b><small>Cloud + agentic AI</small></div></div></div></div>
+      <div class="impact-band reveal"><div><span class="impact-label">AT AMAZON, I HELPED DRIVE</span><strong class="count" data-target="128" data-suffix="h">128h</strong><small>of monthly manual effort saved</small></div><div><span class="impact-label">CONSOLIDATING</span><strong><span class="count" data-target="438">438</span><small class="middle-arrow"> → </small><span class="count" data-target="93">93</span></strong><small>reporting metrics into a governed source</small></div><div><span class="impact-label">AN ESTIMATED</span><strong><span class="count" data-target="300" data-prefix="$" data-suffix="k">$300k</span></strong><small>in operational savings</small></div></div>
+    </section>
+    <section class="section work-section" id="work"><div class="layout"><div class="section-heading"><span class="section-index">02 / THINGS I'VE WORKED ON</span><span class="section-mark">↗</span></div><div class="work-title-row"><h2>Selected <em>work.</em></h2><p>Not just what I made.<br><strong>Why it matters.</strong></p></div><div class="work-filters" role="group" aria-label="Filter projects"><button data-filter="all" class="filter active" type="button">All projects <span>04</span></button><button data-filter="data" class="filter" type="button">Data / BI</button><button data-filter="cloud" class="filter" type="button">Cloud</button><button data-filter="ai" class="filter" type="button">Applied AI</button></div><div id="projectGrid" class="project-grid" aria-live="polite"></div><div class="work-footer"><span>↳ CLICK ANY PROJECT TO EXPLORE THE STORY & ARCHITECTURE</span><span>BUILT WITH INTENTION ✳</span></div></div></section>
+    <section class="section lab-section layout" id="lab"><div class="section-heading"><span class="section-index">03 / INTERACTIVE PLAYGROUND</span><span class="section-mark">✺</span></div><div class="lab-intro"><div><h2>Don't just<br>read. <em>Explore.</em></h2><p>Here's a tiny interactive walkthrough of how I approach an actual problem, from raw data to insight. Click through the stages.</p></div><div class="lab-tag">BUILT TO BE PLAYED WITH<br>NOT JUST LOOKED AT ↘</div></div><div class="lab-app"><div class="lab-top"><div class="window-dots"><i></i><i></i><i></i></div><span>the-making-sense-machine / amazon-bie</span><span class="lab-live">● INTERACTIVE</span></div><div class="lab-body"><aside class="lab-sidebar"><p>EXPLORE THE PIPELINE</p><button class="pipeline-step active" type="button" data-step="0"><span>01</span> The problem <b>↗</b></button><button class="pipeline-step" type="button" data-step="1"><span>02</span> Consolidate <b>↗</b></button><button class="pipeline-step" type="button" data-step="2"><span>03</span> Build the flow <b>↗</b></button><button class="pipeline-step" type="button" data-step="3"><span>04</span> Business impact <b>↗</b></button><div class="lab-aside-bottom">REAL WORK.<br>SIMPLIFIED TO EXPLORE.</div></aside><div class="lab-display"><div class="lab-display-meta"><span id="labStepTag">STEP 01 / THE PROBLEM</span><span>AMAZON · LAST MILE</span></div><h3 id="labTitle">Too many numbers. Not enough clarity.</h3><p id="labDescription">Hundreds of fragmented reporting metrics made recurring reviews harder to maintain and trust.</p><div id="labVisual" class="lab-visual" aria-live="polite"></div><div class="lab-controls"><span id="labIndex">01 / 04</span><div><button id="labPrev" type="button" aria-label="Previous pipeline stage">←</button><button id="labNext" type="button" aria-label="Next pipeline stage">→</button></div></div></div></div></div></section>
+    <section class="section timeline-section layout"><div class="section-heading"><span class="section-index">04 / THE JOURNEY SO FAR</span><span class="section-mark">✳</span></div><div class="timeline-grid"><div><h2>A little bit<br>of <em>everything.</em></h2><p>Each stop taught me something different about turning ideas into useful systems.</p></div><div class="timeline"><div class="timeline-item"><span>2025</span><div><h3>Business Intelligence Engineer Intern</h3><p>Amazon · Last Mile Central Flow</p><small>Operational reporting, data pipelines, AWS, measurable time savings.</small></div></div><div class="timeline-item"><span>2024—26</span><div><h3>M.S. Business Analytics & AI</h3><p>University of Texas at Dallas</p><small>Advanced analytics, machine learning, cloud computing, and real-world systems.</small></div></div><div class="timeline-item"><span>EARLIER</span><div><h3>Engineering foundations</h3><p>Computer science + hands-on internships</p><small>Built up through data engineering, analytics, and visualization.</small></div></div></div></div></section>
+    <section class="contact-section" id="contact"><div class="layout contact-inner"><div class="contact-star" aria-hidden="true">✳</div><p>GOT AN INTERESTING PROBLEM?</p><h2>Let's make<br><em>something click.</em></h2><p class="contact-sub">I'm interested in data engineering, business intelligence, cloud systems and practical AI. If that's your world too, we should talk.</p><div class="contact-actions"><button class="btn contact-button" id="copyIntro" type="button">Copy an introduction ↗</button><a class="btn contact-secondary" href="#home">Back to the top ↑</a></div><p class="copy-feedback" id="copyFeedback" aria-live="polite"></p><div class="footer"><span>© <span id="year"></span> ATHARVA GARDE</span><span>DESIGNED TO BE EXPLORED, NOT SKIMMED.</span><span>MADE WITH CURIOSITY ✳</span></div></div></section>
+  </main>
+  <dialog id="projectDialog" class="project-dialog" aria-label="Project case study"><div class="dialog-shell"><button class="dialog-close" id="closeDialog" type="button" aria-label="Close case study">✕</button><div id="dialogContent"></div></div></dialog>
+  <script src="script.js" defer></script>
+</body>
+</html>
