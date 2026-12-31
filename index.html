@@ -8,10 +8,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+/* Take the leap video overlay — click AG. ATHARVA GARDE to open */
+.wordmark{cursor:pointer}
+.leap-dialog{border:1px solid #2c2c2c;background:#0a0a0a;color:#f2f0e9;padding:14px;width:min(92vw,460px);max-height:92vh}
+.leap-dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(6px)}
+.leap-dialog video{display:block;width:100%;height:auto;max-height:76vh;background:#000}
+.leap-close{display:block;margin:0 0 10px auto;background:none;border:1px solid #2c2c2c;color:#c8f04a;font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.14em;padding:6px 10px;cursor:pointer}
+.leap-close:hover{border-color:#c8f04a}
+.leap-caption{margin:10px 0 0;font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.14em;color:#9a9a94}
+</style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div><div class="reading-progress" id="progress" aria-hidden="true"></div>
-<header class="masthead"><nav class="container nav" aria-label="Main navigation"><a href="#top" class="wordmark">AG<span class="accent">.</span><span class="wordmark-caption">ATHARVA<br>GARDE</span></a><div class="nav-middle"><a href="#work">Work <span>02</span></a><a href="#playground">Playground <span>03</span></a><a href="#about">About <span>04</span></a></div><div class="nav-right"><a class="nav-email" href="mailto:Atharva.Garde@utdallas.edu">Email ↗</a><a class="nav-linkedin" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/ACoAADVGc1kBr8iFoFrciTpMGlh03s9b_Jqy4y4">LinkedIn ↗</a><a class="resume-link" href="resume.pdf" download="Atharva_Garde_Resume.pdf">Résumé <span>↗</span></a><button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">☰</button></div></nav><div class="mobile-menu" id="mobileMenu" hidden><a href="#work">Selected work</a><a href="#playground">Interactive lab</a><a href="#about">About</a><a href="mailto:Atharva.Garde@utdallas.edu">Email ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/ACoAADVGc1kBr8iFoFrciTpMGlh03s9b_Jqy4y4">LinkedIn ↗</a><a href="resume.pdf">Résumé ↓</a></div></header>
+<header class="masthead"><nav class="container nav" aria-label="Main navigation"><a href="#top" class="wordmark" id="leapTrigger" title="Take the leap into 2027">AG<span class="accent">.</span><span class="wordmark-caption">ATHARVA<br>GARDE</span></a><div class="nav-middle"><a href="#work">Work <span>02</span></a><a href="#playground">Playground <span>03</span></a><a href="#about">About <span>04</span></a></div><div class="nav-right"><a class="nav-email" href="mailto:Atharva.Garde@utdallas.edu">Email ↗</a><a class="nav-linkedin" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/ACoAADVGc1kBr8iFoFrciTpMGlh03s9b_Jqy4y4">LinkedIn ↗</a><a class="resume-link" href="resume.pdf" download="Atharva_Garde_Resume.pdf">Résumé <span>↗</span></a><button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">☰</button></div></nav><div class="mobile-menu" id="mobileMenu" hidden><a href="#work">Selected work</a><a href="#playground">Interactive lab</a><a href="#about">About</a><a href="mailto:Atharva.Garde@utdallas.edu">Email ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/ACoAADVGc1kBr8iFoFrciTpMGlh03s9b_Jqy4y4">LinkedIn ↗</a><a href="resume.pdf">Résumé ↓</a></div></header>
 <main id="top">
 <section class="hero container" aria-labelledby="heroTitle"><div class="hero-topline"><span class="eyebrow"><span class="live-dot"></span> OPEN TO NEW OPPORTUNITIES</span><span class="eyebrow hero-coordinates">BASED IN THE U.S. / BUILDING FOR THE WORLD</span></div>
 <div class="hero-layout"><div class="hero-copy"><p class="index-label">DATA ENGINEER × ANALYST × AI BUILDER</p><h1 id="heroTitle">Making<br><span class="hero-outline">complexity</span><br><span class="serif">make sense.</span></h1><p class="hero-subtitle">I'm <strong>Atharva Garde.</strong> I turn fragmented data and cloud systems into reliable decisions—and build AI experiences that make the complicated feel simple.</p><div class="hero-actions"><a class="primary-button" href="#work">Explore selected work <span>↗</span></a><a class="quiet-button" href="mailto:Atharva.Garde@utdallas.edu">Let's connect <span>↗</span></a></div><div class="hero-socials"><a href="https://github.com/atharva1113" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/ACoAADVGc1kBr8iFoFrciTpMGlh03s9b_Jqy4y4" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="resume.pdf" download="Atharva_Garde_Resume.pdf">RÉSUMÉ ↓</a></div></div>
@@ -25,6 +35,37 @@
 <section class="contact-section container" id="contact"><div class="section-overline"><span>05 / THE NEXT GOOD PROBLEM</span><span>LET'S TALK</span></div><h2>Have something<br><em>worth building?</em></h2><a class="big-mail" href="mailto:Atharva.Garde@utdallas.edu">Let's make it happen <span>↗</span></a><div class="contact-sub"><p>Open to conversations about BI, data engineering, cloud and applied AI.</p><div><a href="mailto:Atharva.Garde@utdallas.edu">EMAIL ↗</a><a href="https://www.linkedin.com/in/ACoAADVGc1kBr8iFoFrciTpMGlh03s9b_Jqy4y4" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://github.com/atharva1113" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="resume.pdf" download="Atharva_Garde_Resume.pdf">RÉSUMÉ ↓</a></div></div></section>
 </main><footer class="footer"><div class="container footer-inner"><div class="footer-brand">AG<span>✳</span></div><span>DESIGNED TO SHOW THE THINKING, NOT JUST THE OUTPUT.</span><a href="#top">BACK TO TOP ↑</a><span>© <span id="year">2026</span> ATHARVA GARDE</span></div></footer>
 <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><span id="dialogType">CASE STUDY</span><button id="closeDialog" type="button" aria-label="Close case study">✕</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<dialog id="leapDialog" class="leap-dialog" aria-label="Take the leap into 2027">
+  <button class="leap-close" id="leapClose" type="button" aria-label="Close video">× CLOSE</button>
+  <video id="leapVideo" src="take-the-leap.mp4" controls playsinline preload="metadata"></video>
+  <p class="leap-caption">FIG 00 / TAKE THE LEAP INTO 2027</p>
+</dialog>
 <div class="toast" id="resumeToast" role="status" aria-live="polite" hidden>To enable résumé downloads, upload your chosen PDF as <strong>resume.pdf</strong> to this repository.</div>
 <script src="script.js" defer></script>
+<script>
+// Take the leap: click AG. ATHARVA GARDE to play the video
+(function () {
+  var trigger = document.getElementById('leapTrigger');
+  var dialog = document.getElementById('leapDialog');
+  var video = document.getElementById('leapVideo');
+  var closeBtn = document.getElementById('leapClose');
+  if (!trigger || !dialog || !video) return;
+  trigger.addEventListener('click', function (e) {
+    e.preventDefault();
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else dialog.setAttribute('open', '');
+    video.currentTime = 0;
+    video.play();
+  });
+  function closeLeap() {
+    video.pause();
+    if (dialog.open) dialog.close();
+  }
+  if (closeBtn) closeBtn.addEventListener('click', closeLeap);
+  dialog.addEventListener('click', function (e) {
+    if (e.target === dialog) closeLeap();
+  });
+  dialog.addEventListener('close', function () { video.pause(); });
+})();
+</script>
 </body></html>
